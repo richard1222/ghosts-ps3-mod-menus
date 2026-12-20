@@ -1,0 +1,13 @@
+# Call of Duty: Ghosts PS3 Mod Menus and Tools Guide
+
+> Complete guide to Ghosts PS3 mod menus and tools. README-only guide repo. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/ghosts-ps3-mod-menus): source, issues and releases
